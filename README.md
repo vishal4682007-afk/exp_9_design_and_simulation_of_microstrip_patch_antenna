@@ -118,26 +118,12 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 
 ---
 
-## Observations
-
-*(Include your own table / plots relevant to the experiment.)*
-
-
-
 ### Graphs
 
+<img width="1080" height="1576" alt="image" src="https://github.com/user-attachments/assets/d0a3d273-5ecd-42fc-aab2-f68c6a516be7" />
 
-* S11 vs frequency
-*(Include your own graph)*
+<img width="1080" height="1333" alt="image" src="https://github.com/user-attachments/assets/77e48345-32f1-4524-8aef-1168bca5d435" />
 
-* VSWR vs frequency
-*(Include your own graph)*
-
-* 2-D E-plane and H-plane radiation patterns
-*(Include your own graph)*
-
-
----
 
 ## Precautions
 
@@ -149,16 +135,12 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 
 ## Result
 
-Resonant Frequency = GHz  
+Resonant Frequency = 2.4GHz  
 
-Return loss = dB
+Return loss = -25dB
 
-VSWR = 
+VSWR = 1.12
 
-Gain = 
+Gain = 6.5dbi
 
-
-## Conclusion
-
-A rectangular microstrip patch antenna was designed and simulated at ______ GHz using Ansys HFSS.
-
+=>A rectangular microstrip patch antenna was designed and simulated at 2.4 GHz using Ansys HFSS.
